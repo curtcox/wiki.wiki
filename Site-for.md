@@ -1,0 +1,108 @@
+- programmer 
+  - [[cursor]]
+  - [[replit]]
+  - [[claude]]
+- designer
+  - [[vO]]
+  - [[playground]]
+  - [[galileo]]
+- copywriter
+  - [[ienni.gi]]
+  - [[copy.ai]]
+  - [[anyword]]
+- product manager
+  - [[productboard]]
+  - [[aha!]]
+  - [[airfocus]]
+- lead magnet machine
+  - [[gamma.ai]]
+  - [[mailerlite]]
+  - [[systeme io]]
+- faceless video producer
+  - [[revid]]
+  - [[pictory]]
+  - [[vidyo.ai]]
+- growth hacker
+  - [[mutinyhg]]
+  - [[growthbook]]
+  - [[voyantis]]
+  - [[phlanx]]
+  - [[viral-loops]] 
+- data scientist
+  - [[obviously.ai]]
+  - [[h2o.ai]]
+  - [[datgrobot]]
+  - [[bigm!]]
+  - [[rapidminer]]
+- sales team
+  - [[apollo.io]]
+  - [[outreach]]
+  - [[gong]]
+- customer support rep
+  - [[intercom]]
+  - [[front]]
+  - [[chatdesk]]
+- financial analyst
+  - [[finta]]
+  - [[runway]]
+  - [[pulse]]
+- legal assistant
+  - [[donotpay]]
+  - [[lawdepot]]
+  - [[wonder.legal]]
+  - [[spellbook]]
+- recruiter
+  - [[dover]]
+  - [[fetcher]]
+  - [[gem]]
+- marketing strategist
+  - [[semrush]]
+  - [[ahrefs]]
+  - [[moz]]
+- UX researcher
+  - [[maze]]
+  - [[hotjar]]
+  - [[ysertesting]]
+- business analyst
+  - [[holistics]]
+  - [[metabase]]
+  - [[preset]] 
+- project manager
+  - [[clickyp]]
+  - [[notion]]
+  - [[coda]]
+  - [[linear]]
+- public relations specialist
+  - [[prezly]]
+  - [[onepitch]]
+  - [[prowly]]
+- social media manager
+  - [[zaap.ai]]
+- video producer
+  - [[runway]]
+  - [[descript]]
+  - [[veed]]
+- email marketer
+  - [[beehjiv]]
+  - [[substack]]
+  - [[convertkit]]
+- idea machine
+  - [[gummysearch]]
+  - [[treendly]]
+  - [[glimpse]]
+- market researcher
+  - [[exploding topics]]
+  - [[trendhunter]]
+  - [[sparktor]]
+- product validator
+  - [[validately]]
+  - [[userfeed]]
+  - [[prelgunchher]] 
+- pitch deck creator
+  - [[beautiful.ai]]
+  - [[gamma]]
+  - [[pitch.com]]
+- startup founder
+  - [[stripe]]
+  - [[producthunt]]
+  - [[angellist]]
