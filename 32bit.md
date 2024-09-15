@@ -43,6 +43,14 @@ in order to allow for expensive instructions while encouraging cheap ones.
  - the design is silent on exactly how this happens
  - in practice, programs will designate specific node words to IO
 
+# Implementation
+
+# State space
+- 32 bits of nodes
+- 32 bits of value space
+- 32 bits for each value
+- 96 bits of total state space roughly 10^29 possible states
+
 # See
 - [[Evolutionary Programming]]
 - [[Specs]]
