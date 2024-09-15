@@ -51,6 +51,16 @@ in order to allow for expensive instructions while encouraging cheap ones.
 - 32 bits for each value
 - 96 bits of total state space roughly 10^29 possible states
 
+# Scalability
+This design is probably difficult to implement efficiently at any scale, however, it can be scaled in many ways:
+- hardware -- simply adding networked machines
+- bit size -- this conception is 32 bits, but that is somewhat arbitrary. 8, 16, and 64 all work similarly.
+- levels -- let's call a value of nodes a cluster. This could easily be extended to a value of clusters.
+
+# Programming
+- [[P]]
+- [[Evolutionary Programming]]
+
 # See
 - [[Evolutionary Programming]]
 - [[Specs]]
