@@ -1,3 +1,6 @@
+# Intro
+- [What is P?](https://p-org.github.io/P/whatisP/)
+
 # Using
 - [Use](https://p-org.github.io/P/getstarted/usingP/)
 
