@@ -1,3 +1,3 @@
 # See
 - [[MiniZinc]]
-- [[MiniHac]]
+- [[Fast Downward]]
